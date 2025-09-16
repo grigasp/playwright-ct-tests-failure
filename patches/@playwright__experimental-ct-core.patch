@@ -1,0 +1,16 @@
+diff --git a/lib/viteUtils.js b/lib/viteUtils.js
+index d8974f0b9d5cc9eaef116a56f7552300a5d87769..8111ca309c973a4e95e5711d88b8cb367082e719 100644
+--- a/lib/viteUtils.js
++++ b/lib/viteUtils.js
+@@ -139,11 +139,6 @@ function hasJSComponents(components) {
+ const importReactRE = /(^|\n|;)import\s+(\*\s+as\s+)?React(,|\s+)/;
+ const compiledReactRE = /(const|var)\s+React\s*=/;
+ function transformIndexFile(id, content, templateDir, registerSource, importInfos) {
+-  if (id.endsWith(".js") && content.includes("React.createElement") && !content.match(importReactRE) && !content.match(compiledReactRE)) {
+-    const code = `import React from 'react';
+-${content}`;
+-    return { code, map: { mappings: "" } };
+-  }
+   const indexTs = import_path.default.join(templateDir, "index.ts");
+   const indexTsx = import_path.default.join(templateDir, "index.tsx");
+   const indexJs = import_path.default.join(templateDir, "index.js");

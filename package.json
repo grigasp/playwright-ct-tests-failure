@@ -1,0 +1,26 @@
+{
+  "name": "playwright-component-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-ct": "playwright test -c playwright-ct.config.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@9.15.0",
+  "devDependencies": {
+    "@playwright/experimental-ct-react": "^1.55.0",
+    "@types/node": "^24.5.0",
+    "@types/react": "^18.3",
+    "@types/react-dom": "^18.3",
+    "react": "^18.3",
+    "react-dom": "^18.3"
+  },
+  "//pnpm": {
+    "patchedDependencies": {
+      "@playwright/experimental-ct-core": "patches/@playwright__experimental-ct-core.patch"
+    }
+  }
+}
