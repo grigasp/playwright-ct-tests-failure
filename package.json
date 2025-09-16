@@ -2,7 +2,7 @@
   "name": "playwright-component-tests",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
     "test-ct": "playwright test -c playwright-ct.config.ts"
   },

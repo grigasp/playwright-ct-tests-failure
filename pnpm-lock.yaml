@@ -4,11 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@playwright/experimental-ct-core':
-    hash: zylnxzjoadvnkpgle6cyzttvgy
-    path: patches/@playwright__experimental-ct-core.patch
-
 importers:
 
   .:
@@ -851,7 +846,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@playwright/experimental-ct-core@1.55.0(patch_hash=zylnxzjoadvnkpgle6cyzttvgy)(@types/node@24.5.0)':
+  '@playwright/experimental-ct-core@1.55.0(@types/node@24.5.0)':
     dependencies:
       playwright: 1.55.0
       playwright-core: 1.55.0
@@ -871,7 +866,7 @@ snapshots:
 
   '@playwright/experimental-ct-react@1.55.0(@types/node@24.5.0)(vite@6.3.6(@types/node@24.5.0))':
     dependencies:
-      '@playwright/experimental-ct-core': 1.55.0(patch_hash=zylnxzjoadvnkpgle6cyzttvgy)(@types/node@24.5.0)
+      '@playwright/experimental-ct-core': 1.55.0(@types/node@24.5.0)
       '@vitejs/plugin-react': 4.7.0(vite@6.3.6(@types/node@24.5.0))
     transitivePeerDependencies:
       - '@types/node'
